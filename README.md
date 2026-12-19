@@ -4,6 +4,8 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/production-scheduling-mcp)](https://pypi.org/project/production-scheduling-mcp/) [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-archiplan-io-production-scheduling-mcp-6f1f4e8b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-archiplan-io-production-scheduling-mcp-6f1f4e8b)
+
 A small real production scheduler for AI assistants.
 
 AI assistants can guess production plans; this server gives them a real solver so the plan fits machines, down times and due dates. It is a small, local MCP tool from [ArchiPlan](https://archiplan.io).
